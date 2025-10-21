@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Toggle Monsters", "Toggle Monsters\Toggle Monsters.csproj", "{2BB89D04-73D5-40EC-9262-9C17942F7A6D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InstantBreak", "InstantBreak\InstantBreak.csproj", "{D28B968B-0076-472B-B25F-F970FBFA3018}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2BB89D04-73D5-40EC-9262-9C17942F7A6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2BB89D04-73D5-40EC-9262-9C17942F7A6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2BB89D04-73D5-40EC-9262-9C17942F7A6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2BB89D04-73D5-40EC-9262-9C17942F7A6D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D28B968B-0076-472B-B25F-F970FBFA3018}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D28B968B-0076-472B-B25F-F970FBFA3018}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D28B968B-0076-472B-B25F-F970FBFA3018}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D28B968B-0076-472B-B25F-F970FBFA3018}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

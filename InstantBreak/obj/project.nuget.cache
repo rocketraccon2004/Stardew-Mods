@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "4dLlMIavkfs=",
+  "success": true,
+  "projectFilePath": "E:\\Stardew Mods\\InstantBreak\\InstantBreak.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\jolyon\\.nuget\\packages\\pathoschild.stardew.modbuildconfig\\4.4.0\\pathoschild.stardew.modbuildconfig.4.4.0.nupkg.sha512"
+  ],
+  "logs": []
+}

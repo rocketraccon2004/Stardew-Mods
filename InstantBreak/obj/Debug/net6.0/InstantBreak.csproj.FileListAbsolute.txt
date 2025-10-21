@@ -1,0 +1,8 @@
+E:\Stardew Mods\InstantBreak\bin\Debug\net6.0\InstantBreak.deps.json
+E:\Stardew Mods\InstantBreak\bin\Debug\net6.0\InstantBreak.dll
+E:\Stardew Mods\InstantBreak\obj\Debug\net6.0\InstantBreak.csproj.AssemblyReference.cache
+E:\Stardew Mods\InstantBreak\obj\Debug\net6.0\InstantBreak.GeneratedMSBuildEditorConfig.editorconfig
+E:\Stardew Mods\InstantBreak\obj\Debug\net6.0\InstantBreak.AssemblyInfoInputs.cache
+E:\Stardew Mods\InstantBreak\obj\Debug\net6.0\InstantBreak.AssemblyInfo.cs
+E:\Stardew Mods\InstantBreak\obj\Debug\net6.0\InstantBreak.csproj.CoreCompileInputs.cache
+E:\Stardew Mods\InstantBreak\obj\Debug\net6.0\InstantBreak.dll

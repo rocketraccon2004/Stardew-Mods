@@ -1,0 +1,10 @@
+{
+  "Name": "Instant Break",
+  "Author": "Rocketraccon2004",
+  "Version": "1.1.0",
+  "Description": "Instantly Break rocks",
+  "UniqueID": "Me.InstantBreak",
+  "EntryDll": "InstantBreak.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": [ "Nexus:15526" ]
+}
